@@ -5,6 +5,7 @@
    width:400px;
    display: inline-block;
    vertical-align: top;
+ 
   
    
 }
@@ -27,4 +28,18 @@
     margin-top: 1px;
     margin-bottom: 10px;
     margin-left: 5px;
+}
+
+.pp{
+    display: inline-block;
+    width: 50px;
+    border-radius: 50%;
+    margin-top: 20px;
+    
+}
+.video-info{
+    display: inline-block;
+    width: 300px;
+    vertical-align: top;
+      margin-top: 10px;
 }
