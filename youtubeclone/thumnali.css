@@ -1,11 +1,30 @@
+.searchbox{
+    display: block;
+}
+.first-video{
+   width:400px;
+   display: inline-block;
+   vertical-align: top;
+  
+   
+}
 .thumb{
-    width: 400px;
+    width: 380px;
     display: block;
      justify-content: center;
      align-items: center;
 }
+.title{
+    font-size: 20px;
+    margin-top: 1px;
+    font-weight: 500;
+    line-height: 29px;
+    margin-bottom: 9px;
 
-.searchbox{
-
-
+}
+.status{
+    font-size: 15px;
+    margin-top: 1px;
+    margin-bottom: 10px;
+    margin-left: 5px;
 }
