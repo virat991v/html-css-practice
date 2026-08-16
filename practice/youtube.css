@@ -1,0 +1,30 @@
+
+.title{
+    font-size:30px;
+    font-family: Arial;
+    align-items: left;
+    font-weight: bold;
+    line-height: 35px;
+    margin-bottom:8px;
+}
+.tech{
+    color:rgb(60, 60, 74);
+
+}
+.tech:hover{
+          opacity:0.7;
+          color:rgb(125, 125, 184);
+          cursor: pointer;
+}
+.tech:active{
+    color:white;
+    transition: color 1s;
+}
+.status{
+    font-size: 23px;
+    font-family: Arial;
+    color: rgb(128, 128, 128);
+    margin-top:0;
+    
+    
+}
