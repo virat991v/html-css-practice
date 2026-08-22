@@ -2,16 +2,17 @@
     display: block;
 }
 .first-video{
-   width:400px;
-   display: inline-block;
-   vertical-align: top;
+   width:100%;
  
-  
-   
+   vertical-align: top;
+
 }
+
+
+
 .thumb{
-    width: 380px;
-    display: block;
+    width: 100%;
+    
      justify-content: center;
      align-items: center;
 }
@@ -27,7 +28,7 @@
     font-size: 15px;
     margin-top: 1px;
     margin-bottom: 10px;
-    margin-left: 5px;
+    margin-left: 1px;
 }
 
 .pp{
@@ -39,7 +40,21 @@
 }
 .video-info{
     display: inline-block;
-    width: 300px;
+    width: 100%;
     vertical-align: top;
       margin-top: 10px;
+      margin-left: 5px;
+}
+
+p{
+    font-family: roboto, Arial;
+}
+
+
+.video-container{
+  
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr; 
+    column-gap: 10px;
+    row-gap: 10px;
 }
