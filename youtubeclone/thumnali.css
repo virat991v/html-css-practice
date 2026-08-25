@@ -22,6 +22,7 @@
     font-weight: 500;
     line-height: 29px;
     margin-bottom: 9px;
+    width: 100%;
 
 }
 .status{
@@ -40,7 +41,7 @@
 }
 .video-info{
     display: inline-block;
-    width: 100%;
+    width: 400px;
     vertical-align: top;
       margin-top: 10px;
       margin-left: 5px;
@@ -57,5 +58,6 @@ p{
     grid-template-columns: 1fr 1fr 1fr; 
     column-gap: 10px;
     row-gap: 10px;
-    margin-left: 50px;
+    margin-left: 80px;
+    margin-top: 60px;
 }
