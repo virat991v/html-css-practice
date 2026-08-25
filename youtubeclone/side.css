@@ -1,0 +1,11 @@
+.left-sider{
+    background-color: white;
+    position: fixed;
+    top:50px;
+    left: 0;
+    bottom: 0;
+    display: flex;
+     flex-direction: column;
+     justify-content: space-between;
+
+}

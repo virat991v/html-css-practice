@@ -3,7 +3,7 @@
 }
 .first-video{
    width:100%;
- 
+   
    vertical-align: top;
 
 }
@@ -57,4 +57,5 @@ p{
     grid-template-columns: 1fr 1fr 1fr; 
     column-gap: 10px;
     row-gap: 10px;
+    margin-left: 50px;
 }
