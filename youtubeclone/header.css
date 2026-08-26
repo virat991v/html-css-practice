@@ -9,6 +9,7 @@
     left: 0;
     right: 0;
     top:0;
+    z-index: 100;
 
 }
 
@@ -90,10 +91,26 @@
 
 .e {
     width: 54px;
-   
+  
 }
 
 .r {
     width: 54px;
    
+}
+.not{
+    position:relative;
+}
+
+.note{
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    background-color: red;
+    border-radius:20px;
+    color: white;
+    padding-left: 5px;
+    padding-right: 5px;
+    font-size: 20px;
+
 }
